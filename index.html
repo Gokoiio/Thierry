@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thierry Patureau, construction neuve et maçonnerie à Pouzauges et dans un rayon de 40 km en Vendée. Découvrez les réalisations et contactez l'entreprise.">
-  <meta name="theme-color" content="#031c53">
-  <title>Thierry Patureau | Construction neuve à Pouzauges</title>
+  <meta name="description" content="Thierry Patureau, artisan sculpteur d’enduit à Pouzauges : enduits décoratifs et décoration imitation pierre en Vendée.">
+  <meta name="theme-color" content="#031C53">
+  <title>Thierry Patureau | Enduits décoratifs & imitation pierre</title>
   <link rel="canonical" href="https://VOTRE-DOMAINE.fr/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="refonte.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "GeneralContractor",
     "name": "Thierry Patureau",
-    "description": "Construction neuve et maçonnerie à Pouzauges et dans les environs.",
+    "description": "Enduits décoratifs et sculpture d’enduit imitation pierre à Pouzauges et dans les environs.",
     "url": "https://VOTRE-DOMAINE.fr/",
     "telephone": "+33XXXXXXXXX",
     "email": "CONTACT@VOTRE-DOMAINE.fr",
@@ -37,7 +38,7 @@
     <a class="brand" href="#accueil" aria-label="Thierry Patureau, accueil">
       <img class="brand-logo" src="Logo%20de%20ma%C3%A7onnerie%20Thierry%20Patureau.png" alt="Thierry Patureau, maçonnerie et sculpture d’enduit">
     </a>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="main-nav" aria-label="Navigation principale">
       <a href="#savoir-faire">Savoir-faire</a>
       <a href="#realisations">Réalisations</a>
@@ -48,62 +49,91 @@
 
   <main id="contenu">
     <section class="hero" id="accueil">
-      <div class="hero-overlay"></div>
       <div class="hero-content">
-        <h1>Construire aujourd’hui.<br><em>Pour longtemps.</em></h1>
-        <p class="hero-copy">Un savoir-faire artisanal au service de vos projets de construction neuve, avec le goût du travail bien fait et des réalisations durables.</p>
+        <p class="eyebrow"><span></span> ARTISAN EN VENDÉE · POUZAUGES</p>
+        <h1>La matière prend<br><em>du caractère.</em></h1>
+        <p class="hero-copy">Enduits décoratifs et décors sculptés imitation pierre, façonnés avec le goût du geste juste et des belles matières.</p>
         <div class="hero-actions">
-          <a class="button button-light" href="#realisations">Voir les réalisations</a>
-          <a class="text-link" href="#contact">Parlons de votre projet <span>↗</span></a>
+          <a class="button button-light" href="#realisations">Découvrir les réalisations <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Parler de votre projet <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-note"><span class="note-line"></span> CONSTRUCTION & MAÇONNERIE</div>
+      <figure class="hero-visual">
+        <img src="assets/photos/hero-chantier.jpg" alt="Réalisation d’enduit décoratif de Thierry Patureau" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder hero-placeholder"><span>LE GESTE ARTISANAL</span><strong>La pierre,<br>sculptée dans l’enduit.</strong><small>Photographie de réalisation à intégrer</small></div>
+        <figcaption><span>ENDUITS DÉCORATIFS</span><span>IMITATION PIERRE</span></figcaption>
+      </figure>
+      <div class="hero-index" aria-hidden="true">01 <span>—</span> 03</div>
+    </section>
+
+    <section class="intro section-wrap" id="savoir-faire">
+      <p class="section-kicker">UN SAVOIR-FAIRE DE MATIÈRE</p>
+      <div class="intro-copy">
+        <h2>Du relief, du <em>caractère.</em></h2>
+        <p>Thierry Patureau façonne l’enduit pour créer des décors singuliers, inspirés par la pierre. La matière se travaille à la main, avec attention portée aux reliefs et à l’harmonie de l’ensemble.</p>
+        <a class="under-link" href="#contact">Échanger sur votre projet <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="intro-number" aria-hidden="true">TP</div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="section-kicker">LE SAVOIR-FAIRE, AU SINGULIER</p><h2>La main au service<br><em>de la matière.</em></h2></div>
+          <p>Chaque décor est pensé pour donner une présence particulière à vos murs et à votre maison.</p>
+        </div>
+        <div class="service-list">
+          <article class="service-item"><span class="service-number">01</span><div><h3>Enduits décoratifs</h3><p>Un travail de texture et de relief pour apporter une finition de caractère à vos surfaces.</p></div><span class="service-mark" aria-hidden="true">↗</span></article>
+          <article class="service-item"><span class="service-number">02</span><div><h3>Imitation pierre</h3><p>Des décors sculptés dans l’enduit qui reprennent l’expression et le rythme de la pierre.</p></div><span class="service-mark" aria-hidden="true">↗</span></article>
+          <article class="service-item"><span class="service-number">03</span><div><h3>Sculpture d’enduit</h3><p>Un savoir-faire artisanal où le geste façonne la matière et révèle ses nuances.</p></div><span class="service-mark" aria-hidden="true">↗</span></article>
+        </div>
+      </div>
     </section>
 
     <section class="work-section" id="realisations">
       <div class="section-wrap">
         <div class="section-heading work-heading">
-          <div><div class="section-kicker">QUELQUES CHANTIERS</div><h2>Le travail parle<br><em>de lui-même.</em></h2></div>
-          <p>Découvrez quelques exemples de réalisations. Les photos ci-dessous sont des emplacements à remplacer par les photos réelles des chantiers de l'entreprise.</p>
+          <div><p class="section-kicker">LA MATIÈRE EN ŒUVRE</p><h2>Des détails<br><em>qui font la différence.</em></h2></div>
+          <p>Quelques regards sur le travail de la matière. Les photographies des réalisations seront ajoutées dès qu’elles seront disponibles.</p>
         </div>
         <div class="gallery">
-          <figure class="gallery-large"><img src="assets/photos/chantier-01.jpg" alt="Photo d'une réalisation de construction neuve à ajouter" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>PHOTO À AJOUTER</span><strong>01</strong><small>Construction neuve</small></div><figcaption><span>01 — CONSTRUCTION</span><b>Projet résidentiel</b></figcaption></figure>
-          <figure><img src="assets/photos/chantier-02.jpg" alt="Photo d'un ouvrage de maçonnerie à ajouter" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>PHOTO À AJOUTER</span><strong>02</strong><small>Maçonnerie</small></div><figcaption><span>02 — MAÇONNERIE</span><b>Ouvrage et détails</b></figcaption></figure>
-          <figure><img src="assets/photos/chantier-03.jpg" alt="Photo d'un chantier terminé à ajouter" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>PHOTO À AJOUTER</span><strong>03</strong><small>Projet terminé</small></div><figcaption><span>03 — RÉALISATION</span><b>Un chantier abouti</b></figcaption></figure>
+          <figure class="gallery-large"><img src="assets/photos/chantier-01.jpg" alt="Réalisation d’enduit décoratif imitation pierre" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>ENDUIT DÉCORATIF</span><strong>01</strong><small>Photographie de réalisation à intégrer</small></div><figcaption><span>01 — MATIÈRE</span><b>Enduit décoratif</b></figcaption></figure>
+          <figure><img src="assets/photos/chantier-02.jpg" alt="Détail d’une décoration sculptée dans l’enduit" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>IMITATION PIERRE</span><strong>02</strong><small>Photographie de réalisation à intégrer</small></div><figcaption><span>02 — RELIEF</span><b>Décor sculpté</b></figcaption></figure>
+          <figure><img src="assets/photos/chantier-03.jpg" alt="Décor en enduit réalisé par Thierry Patureau" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder"><span>GESTE ARTISANAL</span><strong>03</strong><small>Photographie de réalisation à intégrer</small></div><figcaption><span>03 — SAVOIR-FAIRE</span><b>Finition de caractère</b></figcaption></figure>
         </div>
       </div>
     </section>
 
     <section class="area-section section-wrap" id="secteur">
       <div class="area-copy">
-        <div class="section-kicker">04 / ZONE D'INTERVENTION</div>
-        <h2>Un artisan<br><em>près de chez vous.</em></h2>
+        <p class="section-kicker">VOTRE ARTISAN DE PROXIMITÉ</p>
+        <h2>Un savoir-faire<br><em>près de chez vous.</em></h2>
         <p>Basé à Pouzauges, Thierry Patureau étudie les projets dans un rayon d'environ 40 km, selon la nature et l'importance des travaux.</p>
         <p class="area-list">Pouzauges · Les Herbiers · Chantonnay · La Châtaigneraie · Sèvremont · et communes voisines</p>
       </div>
-      <div class="area-graphic"><div class="area-circle circle-one"></div><div class="area-circle circle-two"></div><div class="area-pin">⌖</div><strong>POUZAUGES</strong><small>85700 · VENDÉE</small></div>
+      <div class="area-graphic" aria-label="Zone d’intervention autour de Pouzauges"><div class="area-circle circle-one"></div><div class="area-circle circle-two"></div><span class="area-pin" aria-hidden="true">+</span><strong>POUZAUGES</strong><small>85700 · VENDÉE</small></div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="section-wrap contact-wrap">
         <div>
-          <div class="section-kicker">05 / CONTACT</div>
-          <h2>Votre projet<br><em>commence ici.</em></h2>
-          <p>Vous avez un projet de construction neuve ? Contactez directement Thierry pour en discuter et convenir d'un premier échange.</p>
+          <p class="section-kicker">UN PREMIER ÉCHANGE</p>
+          <h2>Parlons de<br><em>votre projet.</em></h2>
+          <p>Vous imaginez un décor en enduit ou une imitation pierre ? Contactez Thierry pour présenter votre projet et en discuter.</p>
         </div>
         <div class="contact-panel">
-          <span class="panel-label">UN PREMIER CONTACT</span>
+          <span class="panel-label">THIERRY PATUREAU · POUZAUGES</span>
           <a class="contact-phone" href="tel:+33XXXXXXXXX">06 XX XX XX XX</a>
-          <small>Remplacer par le numéro de téléphone de l'entreprise</small>
-          <a class="button button-dark" href="mailto:CONTACT@VOTRE-DOMAINE.fr?subject=Demande%20de%20renseignements">Envoyer un e-mail <span>↗</span></a>
-          <div class="contact-details"><span>THIERRY PATUREAU</span><span>POUZAUGES (85700)</span><span>VENDÉE · 40 KM AUTOUR</span></div>
+          <small>Coordonnées à compléter avant publication</small>
+          <a class="button button-dark" href="mailto:CONTACT@VOTRE-DOMAINE.fr?subject=Demande%20de%20renseignements">Envoyer un e-mail <span aria-hidden="true">↗</span></a>
+          <div class="contact-details"><span>ENDUITS DÉCORATIFS</span><span>IMITATION PIERRE</span><span>VENDÉE · ENVIRON 40 KM</span></div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">TP</span><span><strong>THIERRY PATUREAU</strong><small>CONSTRUCTION NEUVE</small></span></a>
+    <a class="footer-brand" href="#accueil" aria-label="Thierry Patureau, retour en haut de page"><img src="Logo%20de%20ma%C3%A7onnerie%20Thierry%20Patureau.png" alt="Thierry Patureau, sculpteur d’enduit"></a>
     <p>© <span id="year"></span> Thierry Patureau. Tous droits réservés.</p>
     <div><a href="mentions-legales.html">Mentions légales</a><a href="mailto:CONTACT@VOTRE-DOMAINE.fr">Contact</a></div>
   </footer>
